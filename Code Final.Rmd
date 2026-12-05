@@ -193,7 +193,7 @@ which.max(boxCox(model)$y)
 boxCox(model)$x[32]
 
 # Transform the model.
-transBP <- 1000 * (cleaned_data$BPSysAve)^(-1)
+transBP <- (cleaned_data$BPSysAve)^(-1)
 
 # Apply transformations to AlcoholYear and BMI predictors to address right skew.
 
